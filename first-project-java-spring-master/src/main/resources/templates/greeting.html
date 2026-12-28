@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Greeting</title>
+</head>
+<body>
+<p th:text="'Hello, ' + ${name} + '!'"></p>
+
+<img th:src="@{/images/vistula.png}"
+     width="600" height="600"
+     alt="Vistula logo">
+</body>
+</html>
